@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "functions": {
+    "pages/api/**/*.ts": {
+      "maxDuration": 60
+    }
+  },
+  "env": {
+    "BROWSERLESS_API_KEY": "@browserless_api_key",
+    "GEMINI_API_KEY": "@gemini_api_key"
+  }
+}
